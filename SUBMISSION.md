@@ -4,7 +4,7 @@ Candidate Name: Vaaruni Sharma
 
 Institution & Roll Identifier: VIT Bhopal University | 23BCE10624
 
-GitHub Repository Link: 
+GitHub Repository Link: https://github.com/vaaruni-12/VoiceGuard_AI
 
 Target Commit Hash: 
 
